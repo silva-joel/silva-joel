@@ -24,4 +24,4 @@ I build modern web applications and mobile apps, caring about clean code, good a
 ---
 
 ### 📫 How to reach me
-[LinkedIn](www.linkedin.com/in/joel-da-silva-lima)
+[LinkedIn](https://www.linkedin.com/in/joel-da-silva-lima/)
