@@ -1,16 +1,27 @@
-## Hi there 👋
+### Hi, I'm Joel 👋
 
-<!--
-**silva-joel/silva-joel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on **Full Stack** and **Mobile** development.
 
-Here are some ideas to get you started:
+I build modern web applications and mobile apps, caring about clean code, good architecture and solid user experience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+
+**Frontend:** React, Next.js, TypeScript, Tailwind CSS  
+**Backend:** Java, NestJS, .NET  
+**Mobile:** Kotlin / Flutter  
+**Database:** PostgreSQL, MongoDB  
+**Others:** Docker, Git, REST APIs, Linux
+
+---
+
+### 🔭 Currently focusing on
+- Building scalable full stack applications
+- Improving mobile development skills
+- Clean architecture and best practices
+
+---
+
+### 📫 How to reach me
+[LinkedIn](www.linkedin.com/in/joel-da-silva-lima)
